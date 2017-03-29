@@ -1,8 +1,6 @@
 # Problem Statement
 
-A healthy building has a complex ecosystem of functional parts—an exterior shell, a foundation, plumbing, electrical wiring, gas lines, temperature control, ventilation, and many other features for the health, safety and comfort of its occupants. Keeping a building healthy requires constant monitoring and maintenance, as its materials break down with use and age. 
-
-A building manager or attentive homeowner knows how to gauge the health of a building and its different systems. Frequent monitoring and use are the keys to discovering problems early and acting to prevent minor problems from becoming major ones. While it usually takes time for buildings to deteriorate, it can be surprising how fast a building can develop major problems that are not apparent from the outside. At worst, buildings conditions can cause serious injury or even death to people who enter.
+A healthy building has a complex ecosystem of functional parts—an exterior shell, a foundation, plumbing, electrical wiring, gas lines, temperature control, ventilation, and many other features for the health, safety and comfort of its occupants. Keeping a building healthy requires constant monitoring and maintenance, as its materials break down with use and age. It can be surprising how fast a building can develop major problems that are not apparent from the outside. At worst, buildings conditions can cause serious injury or even death to people who enter.
 
 Local governments have a strong interest in encouraging owners to maintain their buildings. Knowing the health status of a building is important for the function of many departments, especially those like Police and Fire who enter buildings to protect communities from building-related problems. However, governments do not have the resources to proactively visit all buildings to determine their status. 
 
@@ -37,8 +35,8 @@ The goal of this project is to create a simple visual interface to explore the h
 
 # Milestones
 
-* Consolidate data into a single data warehouse
-* Link building records to building footprints
-* Machine learn to map unmatched building records to the correct building footprint
-* Classify buildings based on selected building health attributes
-* Integrate classifications and data into OpenGrid for visual display
+* Consolidate data into a single data warehouse (March - April)
+* Link building records to building footprints (March - April)
+* Machine learn to map unmatched building records to the correct building footprint (April - May)
+* Classify buildings based on selected building health attributes (April - May)
+* Integrate classifications and data into OpenGrid for visual display (May - June)
