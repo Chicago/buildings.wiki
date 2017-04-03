@@ -36,7 +36,6 @@ The goal of this project is to create a simple visual interface to explore the h
 # Milestones
 
 * Consolidate data into a single data warehouse (March - April)
-* Link building records to building footprints (March - April)
-* Machine learn to map unmatched building records to the correct building footprint (April - May)
+* Link building records to building footprints (March - May)
 * Classify buildings based on selected building health attributes (April - May)
 * Integrate classifications and data into OpenGrid for visual display (May - June)
