@@ -1,4 +1,4 @@
-There are multiple ways to reference the same building. For example:
+There are multiple ways to reference the same building. For example, these are all for the same single building:
 
 * 1401 - 1403 West Huron St.
 * 1401 W Huron Street
