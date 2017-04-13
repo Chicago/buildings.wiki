@@ -26,14 +26,17 @@ I tried Step 1 on a few census tracts that have a typical mix of residential, co
 
 Step 1 matched more records that I expected, and the matches should be correct since the address is essentially an exact match. To see what kind of records are left, here is a map before matching through Step 1:
 
+### All Violations (2076 records)
 ![1](https://cloud.githubusercontent.com/assets/16853555/24969876/e57baf42-1f77-11e7-9985-db8c64557eb0.PNG)  
 
 And here is a map after Step 1 matching:
 
+### Violations Not Matched to Building (242 records)
 ![2](https://cloud.githubusercontent.com/assets/16853555/24969893/f9616056-1f77-11e7-9d5d-ae511d44c538.PNG)
 
 It looks like there are three types of situations remaining. These can be seen in the following map:
 
+### Zoomed in - Violations Not Matched to Building (242 records)
 ![3](https://cloud.githubusercontent.com/assets/16853555/24969980/502f13ba-1f78-11e7-8a88-fc075013d797.PNG)
 
 * **Corner Buildings**: Point/polygon geospatial analysis can be used to match these
