@@ -13,16 +13,20 @@ There is a [GitHub Milestone](https://github.com/Chicago/buildings/milestone/2) 
 
 An initial analysis can be found [here](https://cdn.rawgit.com/Chicago/buildings/5329f218/linking-to-building.html).
 
-So far, the linking algorithm will take these steps to link records with a building:
+### The Linking Algorithm
+
+So far, the algorithm will take these steps to link records with a building:
 
 1.  Try to match by the address. For example, ```1401 W Huron St``` matches ```1401 - 1403 W Huron St```. Due to odds/evens being on opposite sides of the street, ```1402 W Huron St``` would not match. If there is no match, go on to step 2.
 2.  Try to match by point-in-polygon or distance-to-polygon.
 
+### Initial Results
+
 I tried Step 1 on a few census tracts that have a typical mix of residential, commercial, and industrial buildings. In my analysis, I linked building violation records to their corresponding building in the Building Shapefiles dataset. Here are the results:
 
-* 2076 records
-* 1834 matched (88%)
-* 242 not matched (12%)
+* **2076** total records
+* **1834** matched (88%)
+* **242** not matched (12%)
 
 Step 1 matched more records that I expected, and the matches should be correct since the address is essentially an exact match. To see what kind of records are left, here is a map before matching through Step 1:
 
@@ -38,6 +42,8 @@ It looks like there are three types of situations remaining. These can be seen i
 
 ### Zoomed in - Violations Not Matched to Building (242 records)
 ![3](https://cloud.githubusercontent.com/assets/16853555/24969980/502f13ba-1f78-11e7-8a88-fc075013d797.PNG)
+
+### Takeaways
 
 * **Corner Buildings**: Point/polygon geospatial analysis can be used to match these
 * **Vacant Lots or New Construction**: Some violations seem to correspond to a lot without a building shapefile. These could be buildings that were demolished after the violation occurred or could be violations for new construction. Point/polygon geospatial analysis would incorrectly link these to the wrong building
