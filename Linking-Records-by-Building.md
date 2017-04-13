@@ -52,3 +52,5 @@ to match these
 
 Possible solution: There will still be a tax parcel shapefile even if the building shapefile is missing. We could use geospatial analysis to link these records to the tax parcel, which could then be easily matched to building shapefiles.
 
+### Tax Parcel Shapes + Violations Not Matched to Building (242 records)
+![capture](https://cloud.githubusercontent.com/assets/16853555/25019441/2da35dfa-2050-11e7-9d98-5673ddf5b9d8.PNG)
