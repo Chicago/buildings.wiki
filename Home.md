@@ -1,3 +1,10 @@
+# [Milestones](https://github.com/Chicago/buildings/milestones)
+
+* [Determine which building records belong to](https://github.com/Chicago/buildings/milestone/2) (March - April)
+* [Acquire and normalize the data](https://github.com/Chicago/buildings/milestone/1) (March - May)
+* [Classify buildings based on selected building health attributes](https://github.com/Chicago/buildings/milestone/3) (April - May)
+* [Integrate classifications and data into OpenGrid for visual display](https://github.com/Chicago/buildings/milestone/4) (May - June)
+
 # Problem Statement
 
 A healthy building has a complex ecosystem of functional parts—an exterior shell, a foundation, plumbing, electrical wiring, gas lines, temperature control, ventilation, and many other features for the health, safety and comfort of its occupants. Keeping a building healthy requires constant monitoring and maintenance, as its materials break down with use and age. It can be surprising how fast a building can develop major problems that are not apparent from the outside. At worst, buildings conditions can cause serious injury or even death to people who enter.
@@ -32,10 +39,3 @@ The goal of this project is to create a simple visual interface to explore the h
 * Fire department
   + Determine which buildings are likely to have dangerous conditions
   + Use data when deciding if a firefighter should take extra precautions when entering a building
-
-# Milestones
-
-* Consolidate data into a single data warehouse (March - April)
-* Link building records to building footprints (March - May)
-* Classify buildings based on selected building health attributes (April - May)
-* Integrate classifications and data into OpenGrid for visual display (May - June)
