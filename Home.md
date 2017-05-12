@@ -1,9 +1,6 @@
-# [Milestones](https://github.com/Chicago/buildings/milestones)
+Check the [Project Board](https://waffle.io/Chicago/buildings) to see overall development status.
 
-* [Determine which building records belong to](https://github.com/Chicago/buildings/milestone/2) (March - April)
-* [Acquire and normalize the data](https://github.com/Chicago/buildings/milestone/1) (March - May)
-* [Classify buildings based on selected building health attributes](https://github.com/Chicago/buildings/milestone/3) (April - May)
-* [Integrate classifications and data into OpenGrid for visual display](https://github.com/Chicago/buildings/milestone/4) (May - June)
+Check the [Milestones](https://github.com/Chicago/buildings/milestones) to track progress on major pieces of work.
 
 # Problem Statement
 
